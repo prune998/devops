@@ -10,12 +10,13 @@ import (
 	"sync"
 
 	"github.com/hashicorp/go-retryablehttp"
-	"gitlab.bouncex.net/devops/idp/gitlab-webhook.git/logging"
 	gitlab "gitlab.com/gitlab-org/api/client-go"
+
+	"github.com/prune998/devops/CICD/go-gitlab-list-repos/logging"
 )
 
 type GitProject struct {
-	ID                *int    `json:"id" yaml:"id"`
+	ID                *int64 `json:"id" yaml:"id"`
 	Name              *string `json:"name" yaml:"name"`
 	Path              *string `json:"path" yaml:"path"`
 	PathWithNamespace *string `json:"path_with_namespace" yaml:"path_with_namespace"`

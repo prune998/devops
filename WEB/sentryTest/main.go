@@ -119,7 +119,7 @@ func beforeSend() {
 
 func configureScope() {
 	sentry.ConfigureScope(func(scope *sentry.Scope) {
-		scope.SetExtra("oristhis", "justfantasy")
+		scope.SetContext("oristhis", sentry.Context{"value": "justfantasy"})
 		scope.SetTag("isthis", "reallife")
 		scope.SetLevel(sentry.LevelFatal)
 		scope.SetUser(sentry.User{

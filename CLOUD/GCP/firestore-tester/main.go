@@ -45,7 +45,6 @@ func main() {
         }
         defer client.Close()
 
-        fmt.Println(client.)
         documents := client.Collection(collection).Where("requires_update", "==", true).Select().Documents(ctx)
         snapshots, err := documents.GetAll()
         for _,i := range snapshots {

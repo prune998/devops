@@ -1,3 +1,3 @@
 module github.com/prune998/devops/GOLANG/boilerplate
 
-go 1.23.5
+go 1.27.5

@@ -103,7 +103,7 @@ func main() {
 	ctx, cancel := context.WithCancel(context.Background())
 
 	// Grab SIGINT and exit all threads
-	c := make(chan os.Signal)
+	c := make(chan os.Signal, 1)
 	signal.Notify(c, os.Interrupt, syscall.SIGTERM)
 	go func() {
 		<-c
