@@ -40,7 +40,7 @@ func main() {
 		os.Exit(1)
 	}
 
-	response, err := service2.Projects.Projects.ServiceAccounts.List("projects/" + projectID).Do()
+	_, err = service2.Projects.QueryAccounts("projects/"+*projectID, &identitytoolkit.GoogleCloudIdentitytoolkitV1QueryUserInfoRequest{}).Do()
 	if err != nil {
 		logger.Log("msg", "error listing images", "err", err)
 		os.Exit(1)

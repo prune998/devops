@@ -91,7 +91,7 @@ func main() {
 		fmt.Printf("\t%s (%s) - %s", l.GetKey(), l.GetValueType(), l.GetDescription())
 	}
 
-	fmt.Println("\n\n")
+	fmt.Print("\n\n")
 
 	// query the metric
 	startTime := time.Now().UTC().Add(time.Minute * -20)

@@ -7,7 +7,7 @@
 see https://github.com/moby/buildkit/blob/master/frontend/dockerfile/docs/reference.md#run---mounttypebind
 
 ```
-FROM golang:1.23 AS builder
+FROM golang:1.27 AS builder
 ENV CGO_ENABLED="0"
 ENV GOAMD64=v3
 
