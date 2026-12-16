@@ -1041,8 +1041,8 @@
         {
           "current": {
             "selected": false,
-            "text": "wk-qa-us-central-cluster",
-            "value": "wk-qa-us-central-cluster"
+            "text": "qa-us-central-cluster",
+            "value": "qa-us-central-cluster"
           },
           "datasource": {
             "type": "prometheus",
